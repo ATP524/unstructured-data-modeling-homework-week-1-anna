@@ -1,0 +1,5 @@
+METHOD,LESSON_SLUG,WINDOWS,MIN_SECONDS,P25_SECONDS,MEDIAN_SECONDS,P75_SECONDS,MAX_SECONDS,MIN_CHARS,MEDIAN_CHARS,MAX_CHARS,AVG_CUES_PER_WINDOW
+CHARACTER,unstructureddatamodelingonsnowflakeday1lab-nov26,40,59.9,96.1,96.2,96.3,96.4,932,1497,1499,
+CHARACTER,unstructureddatamodelingonsnowflakeday1lecture-nov26,35,55.0,85.2,85.3,85.4,85.4,964,1497,1499,
+CUE,unstructureddatamodelingonsnowflakeday1lab-nov26,83,33.8,37.9,39.4,40.7,46.0,280,599,811,14.7
+CUE,unstructureddatamodelingonsnowflakeday1lecture-nov26,65,8.9,38.5,39.7,41.4,44.6,184,673,842,16.3

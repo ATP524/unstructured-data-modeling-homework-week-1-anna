@@ -1,0 +1,12 @@
+control,value,where
+Input,view hw1_chunks: the two assigned lessons only,"same view, filtered by method"
+Text formatting,"TRIM(REGEXP_REPLACE(text, '\s+', ' '))",applied in B2 and B3
+Embedding model,snowflake-arctic-embed-l-v2.0,$text_embed_model (the lab's)
+Embedding rule,documents as-is; queries 'query: ' + question text,same as the lab's 06b / 09c
+Query input,question text only (hw1_questions.question_text),"no evidence, no lesson hint"
+Ranking,"VECTOR_COSINE_SIMILARITY, each corpus ranked separately",C2.build
+Top-k,3,$hw1_top_k
+Tie-break,source_id ascending,"ORDER BY score DESC, source_id"
+Jump rule,jump_second = chunk start_second,same rule for both methods
+Questions,Q1-Q8 (is_scored); U1 excluded from ranking and run log,U1 is used only in Part E
+Evidence intervals,not read by C1 or C2,"labelled blind in D.0, before ranking"

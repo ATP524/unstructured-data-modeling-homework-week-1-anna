@@ -54,28 +54,25 @@ This example assumes one transcript row per lesson and cues in chronological arr
 
 Use the same ranking method, embedding model, text formatting rules, two lessons, questions, and top‑k for both corpora. One option is Day 2’s `AI_EMBED` and cosine similarity. Rank each corpus separately, with a deterministic tie-break such as source ID. Use only the question text as query input and do not tune the scored run using the evidence intervals.
 
-Save the top three results for each scored question and method using the CSV columns listed under “What to submit”. Use one-based ranks and seconds, and save the actual `jump_second` each citation would use. The default is the chunk’s start; document any alternative and apply the same rule to both methods. Keep a run log for all 16 scored question/method pairs, including searches that returned zero rows or failed. Export the rankings and run log before using the scoring intervals.
+Save the top three results for each scored question and method using the CSV columns listed under “What to submit”. Use one-based ranks and seconds, and save the actual `jump_second` each citation would use. The default is the chunk’s start; document any alternative and apply the same rule to both methods. Keep a run log for all 16 scored question/method pairs, including searches that returned zero rows or failed. Export and submit your original rankings and run log. Do not rerun searches to change those rankings after export.
 
-## D. Score retrieval and timestamp accuracy (25 points)
+## D. Review one retrieval result (25 points)
 
-Use the instructor’s scoring intervals once the rankings are frozen. Match on lesson slug as well as time. A result qualifies if the chunk and an accepted evidence interval overlap for a positive duration; touching a boundary alone does not count.
+**Submit without waiting for the scoring intervals.** You do not need to calculate Hit@3, paired median timestamp error, the paired sample size, or per-question hit and miss labels. The 18 points for those calculations are awarded automatically. The instructor may calculate the metrics later from your submitted rankings.
 
-- **Hit@3:** For each method, divide the number of questions with a qualifying result in the top three by eight. A completed search with no results is a miss. Flag missing or failed runs separately instead of claiming they completed.
-- **Paired median timestamp error:** Keep only questions both methods hit. For each method, take its highest-ranked qualifying result and compare the saved jump point to the overlapping accepted interval. Error is zero inside the interval; outside it, use the distance to the nearest endpoint. If the chosen result overlaps several accepted intervals, use the smallest distance. Report a separate median in seconds for each method and the shared question count. If there are no shared hits, report `N/A` for both medians.
-
-Explain one retrieval miss or poorly placed jump. If neither occurred, inspect the worst jump or a plausible distractor. Chunk lengths and the source text also differ between these two approaches, so avoid attributing every ranking difference to timestamps alone.
+For the remaining 7 points, pick one question and explain something you notice in the saved results for either method. For example, describe a plausible distractor, a jump that lands before the relevant explanation, or a difference in how much context the two methods return. Cite the retrieved chunk or run-log entry that supports your observation. You do not need to establish a formal hit or miss.
 
 ## E. Generate and verify cited answers (15 points)
 
 Use `AI_COMPLETE` and a saved list of retrieved sources to answer one supported question. Ask for an answer, a faithful quote, and a source ID. Verify the quote against the source text. Look up the lesson and jump point from the retrieved Snowflake row; do not ask the model to invent a timestamp. Show the lesson and timestamp, with a jump link if supported by your lesson player.
 
-Run `U1` using the same retrieval and answer workflow. Ask the model to say `I could not find that in the assigned transcripts.` when the sources do not support an answer. Save its actual output and say whether it abstained. Leave `U1` out of the scored metrics.
+Run `U1` using the same retrieval and answer workflow. Ask the model to say `I could not find that in the assigned transcripts.` when the sources do not support an answer. Save its actual output and say whether it abstained. `U1` is not part of the Q1–Q8 ranking export or instructor scoring.
 
 ## What to submit
 
 - Your completed worksheet or a Snowflake notebook export, with no credentials.
 - Redacted ingestion evidence for both lessons.
 - `ranked_results.csv` and a run-log export. Include `question_id,method,rank,source_id,lesson_slug,start_second,end_second,jump_second` in the ranked export.
-- `results.md` with per-question results, the two Hit@3 scores and paired median errors, the paired sample size, your diagnosis, and both answer runs with the retrieved context used to check them. Keep course materials and excerpts in the private submission.
+- `results.md` with your diagnosis from section D and both answer runs with the retrieved context used to check them. No scoring intervals or metrics are required. Keep course materials and excerpts in the private submission.
 
 Grades reward the workflow and your diagnosis. Neither method has to win.

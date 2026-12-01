@@ -1,0 +1,20 @@
+readme,requirement,cell,evidence,pass
+A.1,reference.sql run; both readiness checks TRUE,[A.1] Build the reference inputs ...,A1.check,PASS
+A.2,"both lessons: full text, nonempty cues; redacted inventory exported",[A.2] Transcript inventory ...,"A2.check, ingestion_inventory.csv",PASS
+A.3,ingest only if missing; query ID if it fails,[A.3] Conditional ingest ...,hw1_ingest_evidence,PASS
+B,"CHARACTER: 1,500 / 200 on the two lessons, estimated times",[B.CHARACTER] + [B.CUE] ...,hw1_chunks_character,PASS
+B,"CUE: cues flattened in order, ~40 s windows, cues never cut, rule explained",[B.CHARACTER] + [B.CUE] ...,"hw1_chunks_cue, B3.check_req2",PASS
+B.req1,"stable source ID, lesson slug, text, start, end",[B.req1] Chunk schema check,B3.check_req1,PASS
+B.req2,"malformed ranges, missing/skipped cues, unintended gaps",[B.req2] Quality checks,B3.check_req2,PASS
+B.req3,a recording pause is not a processing gap,[B.req3] Processing gaps ... vs recording pauses,B3.check_req3,PASS
+B.req4,exclusions explained; window counts and typical lengths,[B.req4] Saved diagnostics ...,"b_diagnostics.csv, b_lengths.csv, b_exclusions.csv",PASS
+B.assumptions,one row per lesson; chronological order; excluded cues counted,[B.assumptions] + [B.cues] ...,"B1.check_one_row, B1.check_order",PASS
+B.req5,inspect actual chunk lengths before retrieval,[B.req5] Shortest and longest chunks,hw1_analyst_notes.md B.req5,PASS
+D.0,"blind ground truth: search, proposals, review, validation","[D.0 steps 1-5], Manual review 1 and 2","G1.check_labels, d0_ground_truth.csv, d0_review_context.csv",PASS
+C,same controls for both corpora; question text only; not tuned on intervals,[C.controls] ...,c_controls.csv,PASS
+C,top 3 per question and method; 16-row run log; exported; not rerun after export,"[C.rank], [C.export + freeze]","C2.check, ranked_results.csv, run_log.csv, hw1_ranking_freeze",PASS
+D (original),Hit@3 over 8; paired median timestamp error; failed runs flagged,[D.score] ...,"D1.check, d_scores.csv",PASS
+D (both),"diagnosis of one question, citing a chunk or run-log entry and its numbers",[D.diagnosis] ...,hw1_analyst_notes.md D.diagnosis,PASS
+E,"AI_COMPLETE answer, quote verified, lesson and jump from the row",[E.answer + E.U1] ...,"E1.check, e_answer_runs.csv",PASS
+E,U1 same workflow; output saved; abstained?,[E.answer + E.U1] ...,hw1_answer_runs (U1),PASS
+Submit,results.md with D diagnosis and both answer runs with context,[Submit] results.md,results.md,PASS

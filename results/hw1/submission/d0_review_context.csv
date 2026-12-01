@@ -1,0 +1,226 @@
+QUESTION_ID,INTERVAL_ID,STATUS,LESSON_SLUG,CUE_INDEX,CUE_START,CUE_END,IN_INTERVAL,CUE_TEXT
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,294,725.73,728.39,,the closer you can get it to language
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,295,729.54,734.9906666666667,,The better results you're gonna have So let's step through an example here So
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,296,734.9906666666667,735.38,,say
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,297,735.38,740.4811764705881,,you have a video Right Well there's two things in a video right You have you
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,298,740.4811764705881,740.8,,have
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,299,740.8,744.2661111111112,>>,the you have the image part of the video and you have the audio part of the
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,300,744.2661111111112,744.47,>>,video
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,301,744.8,745.91,>>,So the
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,302,746.96,752.6266666666667,>>,the audio part is easy right So just turn it into an MP3 and then get the
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,303,752.6266666666667,752.96,>>,transcripts
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,304,753.1,754.07,>>,like transcribe it
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,305,754.68,758.7674999999999,>>,And then ensure that the the transcript has good quality cause I don't know if
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,306,758.7674999999999,759.04,,you
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,307,759.04,763.2564705882353,,guys guys seen on the internet like sometimes if I try to caption some of my
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,308,763.2564705882353,763.52,,words
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,309,763.56,768.5904545454546,,like it does a very bad job and like you can use an LLM so you can use LLM as a
+Q1,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,310,768.5904545454546,768.83,,judge
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,224,533.9883333333333,534.28,,your
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,225,534.28,539.7679999999999,,opportunity this is the value right Remember there is like like we're gonna talk
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,226,539.7679999999999,540.16,,about
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,227,540.16,544.1882352941177,,the distribution here in just a second right So we have the 3 types of data
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,228,544.1882352941177,544.44,,right
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,229,544.56,549.7135714285714,>>,So you have the unstructured semi-structured and structured data So 85% of all
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,230,549.7135714285714,550.11,>>,data
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,231,550.12,552.44,>>,is text video and audio 85%
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,232,552.97,557.3950000000001,>>,And then you have a semi-structured is about 12% and then your actual data data
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,233,557.3950000000001,557.69,>>,in
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,234,557.69,562.8815789473684,>>,a table data that like the the data like Excel style data is only 3% of all data
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,235,562.8815789473684,563.17,,and
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,236,563.17,568.9939999999999,,that's like a big opportunity of like we can probably take some of that
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,237,568.9939999999999,569.41,,unstructured
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,238,569.41,574.4499999999999,,data and find insights automated insights that like are going to help us go
+Q2,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,239,574.4499999999999,574.81,,further
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,688,1696.7592857142859,1697.13,,consideration
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,689,1697.38,1700.504705882353,,and we will be talking all about Iceberg over the next couple of weeks as well
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,690,1700.504705882353,1700.7,,as
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,691,1700.7,1703.975294117647,,we're going through our data type mapping So let's go into each one of these a
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,692,1703.975294117647,1704.18,,little
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,693,1704.18,1706.02,>>,bit right So when to use array
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,694,1707.13,1712.605,>>,Well array is pretty easy to think about So array is for ordinal data right
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,695,1712.605,1712.97,>>,Ordinal
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,696,1712.97,1713.52,>>,meaning
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,697,1714.05,1718.73,>>,it has an order like 1234567 or whatever
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,698,1719.25,1725.8592307692309,>>,Document pages calendar positioning ranking like all of these things are ordinal
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,699,1725.8592307692309,1726.41,>>,data
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,700,1726.49,1731.365,>>,Like that's like basically what it is right One of the things I love about
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,701,1731.365,1731.69,>>,arrays
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,702,1731.69,1738.3535294117646,>>,is that you can actually use that fact as data itself The position in the array
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,703,1738.3535294117646,1738.77,,can
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,704,1738.77,1743.4544444444446,,be used as data That's always like and and that's a a beautiful way that you can
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,705,1743.4544444444446,1743.73,,actually
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,706,1744.02,1748.44,,compress your data even more is by doing that is that you can have say you have
+Q3,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,707,1748.44,1748.7,,an
+Q4,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,881,2173.76,2174.92,,just go ahead and use a map
+Q4,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,882,2177.08,2182.170625,,OK we're almost done here guys So variant what's a variant data type Variant is
+Q4,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,883,2182.170625,2182.51,,literally
+Q4,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,884,2182.8,2187.3458823529413,,it's it's like the wildcard data type It's like whatever you want it to be It's
+Q4,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,885,2187.3458823529413,2187.63,,literally
+Q4,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,886,2187.63,2192.306,>>,all it is So remember there is a compression hierarchy when data modeling So
+Q4,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,887,2192.306,2192.64,>>,structured
+Q4,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,888,2192.64,2195.5846153846155,>>,objects are better than maps which are better than semi-structured objects which
+Q4,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,889,2195.5846153846155,2195.83,>>,is
+Q4,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,890,2195.84,2196.68,>>,better than variant
+Q4,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,891,2197.2,2202.9375,,Right Cause Variant has offers no guarantees It's just like you can you can be
+Q4,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,892,2202.9375,2203.32,,anything
+Q4,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,893,2203.32,2207.016,,that you wanna be or whatever That's like what Variant's all about So we're
+Q4,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,894,2207.016,2207.28,,gonna
+Q4,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,895,2207.28,2210.557222222222,,start the workshop here in a second I just wanna I'm gonna you know open up for
+Q4,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,759,1870.49,1874.624375,,that way And like one of the things that's beautiful about this is it's there's
+Q4,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,760,1874.624375,1874.9,,always
+Q4,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,761,1874.9,1875.48,,a trade
+Q4,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,762,1876.05,1878.88,,remember if there's anything you can remember about this is that like
+Q4,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,763,1879.6,1884.509090909091,,The the trade between semi-structured and structured is the following
+Q4,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,764,1884.509090909091,1885.0,>>,Semi-structured
+Q4,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,765,1885.0,1888.35,>>,is more flexible but compresses worse
+Q4,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,766,1889.0,1892.84,>>,Structured is less flexible but compresses better
+Q4,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,767,1893.91,1898.185,,That's how it works The more and and there's a there's there's just a very
+Q4,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,768,1898.185,1898.47,,common
+Q4,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,769,1898.47,1903.9953333333335,,pattern here right The more defined your data model the better it compresses and
+Q4,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,770,1903.9953333333335,1904.39,,the
+Q4,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,771,1904.39,1908.224375,,smaller it is That's why I love Iceberg strucks is because they make you think
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,868,2144.296,2144.54,,data
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,869,2144.54,2149.6079999999997,,type has to be defined It can't just be anything That's the only difference
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,870,2149.6079999999997,2149.97,,between
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,871,2149.98,2152.1,,this and object They're basically the same thing
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,872,2153.67,2154.1,,So
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,873,2155.04,2159.1292307692306,>>,This is great Maps compress better than semi-structured objects because you have
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,874,2159.1292307692306,2159.47,>>,stronger
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,875,2159.47,2163.319411764706,>>,guarantees right Because you know what the uh you know what the data type is on
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,876,2163.319411764706,2163.56,>>,the
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,877,2163.56,2168.508888888889,>>,value side of the key value pair So that's the 11 place where using a map is
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,878,2168.508888888889,2168.8,>>,better
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,879,2168.8,2173.4844444444448,>>,than an object is if you actually if all of your values are the same data type
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,880,2173.4844444444448,2173.76,,then
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,881,2173.76,2174.92,,just go ahead and use a map
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,882,2177.08,2182.170625,,OK we're almost done here guys So variant what's a variant data type Variant is
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,883,2182.170625,2182.51,,literally
+Q4,3,REJECTED,unstructureddatamodelingonsnowflakeday1lecture-nov26,884,2182.8,2187.3458823529413,,it's it's like the wildcard data type It's like whatever you want it to be It's
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,427,1057.264705882353,1057.5,,you
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,428,1057.5,1062.2694444444444,,can kind of use AI parse document So in today's lab we're gonna be going over AI
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,429,1062.2694444444444,1062.55,,parse
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,430,1062.55,1065.8539999999998,,document and AI extract We're gonna be looking at all of this They're pretty
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,431,1065.8539999999998,1066.09,,cool
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,432,1066.1,1071.84,>>,things So with AI parse Document there's basically 3 options OCR is just like
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,433,1071.84,1072.25,>>,where
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,434,1072.25,1076.4313333333334,>>,it reads the characters it just reads the characters from the document and it's
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,435,1076.4313333333334,1076.73,>>,very
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,436,1076.73,1081.276875,>>,fast It doesn't try to make sense of anything If there's an image it just
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,437,1081.276875,1081.58,>>,doesn't
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,438,1081.58,1087.0866666666666,>>,use it's it's OCR you know OCR stands for optical character recognition so it's
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,439,1087.0866666666666,1087.48,>>,just
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,440,1087.49,1091.155625,>>,looking for the letters and numbers in the in the document and then giving you
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,441,1091.155625,1091.4,>>,back
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,442,1091.4,1093.17,>>,the letters and numbers That's literally all it's doing
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,443,1093.69,1097.965,>>,A layout is where now we're gonna be looking at different pages we're gonna be
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,444,1097.965,1098.25,>>,looking
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,445,1098.25,1102.853125,>>,at different values and pages and tables and it's gonna try to actually use more
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,446,1102.853125,1103.16,>>,AI
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,447,1103.17,1107.146,>>,and more knowledge there So that's gonna be another powerful way To go about
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,448,1107.146,1107.43,>>,doing
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,449,1107.43,1111.8726666666666,>>,stuff with layout Agentic is like the new thing Agentic literally just got added
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,450,1111.8726666666666,1112.19,>>,like
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,451,1112.19,1116.9173684210527,>>,a month ago so we can try out Agentic as well to like make sense of even more
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,452,1116.9173684210527,1117.18,>>,stuff
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,453,1117.19,1120.996111111111,>>,like it will try to it it will literally like try to parse the graphs for you
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,454,1120.996111111111,1121.22,>>,and
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,455,1121.22,1126.010588235294,>>,like tell you like the X and Y values of the coordinates and it's pretty cool
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,456,1126.010588235294,1126.31,,It's
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,457,1126.31,1129.8566666666666,,pretty cool stuff AI parse document is a very powerful function We're also gonna
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,458,1129.8566666666666,1130.11,,be
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,459,1130.11,1133.6473333333333,,working with AI extract today AI extract It's like cause if you're looking for
+Q5,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,460,1133.6473333333333,1133.9,,something
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,492,1216.6138461538462,1217.05,,like
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,493,1217.06,1221.4270588235295,,I do not like and is like something that you really have to guard against You
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,494,1221.4270588235295,1221.7,,have
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,495,1221.7,1226.2546666666667,,to guard against with evaluations and but like how do you even do evaluations
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,496,1226.2546666666667,1226.58,,right
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,497,1226.9,1231.3942857142856,>>,So evaluations are pretty straightforward so you just need a ground truth to
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,498,1231.3942857142856,1231.74,>>,compare
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,499,1231.74,1231.99,>>,to
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,500,1232.55,1236.9923529411765,>>,So you might have a document and you generate a ground truth from it and then
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,501,1236.9923529411765,1237.27,>>,you
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,502,1237.27,1241.9355555555555,>>,just look at the ground truth and you look at the result from AI and then you're
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,503,1241.9355555555555,1242.21,>>,like
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,504,1242.55,1248.1694444444445,>>,yes it's good or no it's bad and then you can freaking go from there right So
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,505,1248.1694444444445,1248.5,,like
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,506,1248.66,1252.4578571428572,,this process is super annoying though because like for some things it's like
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,507,1252.4578571428572,1252.75,,isn't
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,508,1252.75,1258.15,,the whole point of doing this with AI to avoid reading the damn PDFs ourselves
+Q6,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,509,1258.15,1258.51,,And
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,587,1440.940625,1441.25,,about
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,588,1441.25,1445.926,,how like if you have a mission-critical PDF parsing pipeline that like and then
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,589,1445.926,1446.26,,you're
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,590,1446.26,1449.785,,like why can't you Just give me like a JSON endpoint a structured endpoint and
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,591,1449.785,1450.02,,it's
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,592,1450.02,1455.2341176470588,>>,like maybe they have both and uh luckily for us like uh the SEC actually does
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,593,1455.2341176470588,1455.56,>>,have
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,594,1455.56,1459.506875,>>,ground truth for a lot of the data that we're trying to extract from these
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,595,1459.506875,1459.77,>>,annual
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,596,1459.77,1463.941875,>>,reports So that will be awesome And then another beautiful way that you can do
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,597,1463.941875,1464.22,>>,things
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,598,1464.22,1469.5120000000002,>>,is with synthetic data generation So it's almost like the opposite So what you
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,599,1469.5120000000002,1469.89,>>,do
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,600,1469.9,1474.7470588235294,>>,is you go from the structured you go from like the results that you want Like
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,601,1474.7470588235294,1475.05,,you're
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,602,1475.05,1480.8100000000002,,saying like OK I want to generate a fake report for a company that has $47
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,603,1480.8100000000002,1481.17,,billion
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,604,1481.17,1485.8072222222222,,in revenue and their CEO had an affair with a Chinese spy and the stock is down
+Q6,2,CONFIRMED,unstructureddatamodelingonsnowflakeday1lecture-nov26,605,1485.8072222222222,1486.08,,30%
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,143,371.27,374.59444444444443,,This merge into statement so if you just try to hit run here it doesn't work So
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,144,374.59444444444443,374.79,,I'll
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,145,374.83,377.31,,I'll show you why we just got to like run these first
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,146,380.75,384.49,,OK so we just created a bunch of tables Let's kind of go through each one of
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,147,384.49,384.71,,these
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,148,384.71,389.2841176470588,>>,tables real quick So we have SEC facts This is gonna be our ground truth that's
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,149,389.2841176470588,389.57,>>,coming
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,150,389.59,392.55,>>,from the S4 our data about Apple and Google
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,151,393.1,397.74666666666667,>>,And then we have our synthetic ground truth This is gonna be data that we are we
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,152,397.74666666666667,398.02,>>,generate
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,153,398.02,401.9772222222222,>>,from our fixtures Our fixtures are in here if you want to like look at like how
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,154,401.9772222222222,402.21,,they
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,155,402.22,405.7711111111111,,work you can you can go into there and see what's going on with that Then we
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,156,405.7711111111111,405.98,,have
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,157,405.98,410.6455555555556,,our ingest log This is gonna be for all of like whenever we hit a different data
+Q6,3,REJECTED,unstructureddatamodelingonsnowflakeday1lab-nov26,158,410.6455555555556,410.92,,source
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,6,17.142777777777777,17.41,,get
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,7,17.42,21.505714285714287,,into Snowflake I sent the 3-minute onboarding video and uh we're gonna be
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,8,21.505714285714287,21.82,,starting
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,9,21.82,26.746315789473684,,from this point and then we will we will go from here So the very first thing we
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,10,26.746315789473684,27.02,,want
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,11,27.02,31.42,>>,to do to like get working with this is we want to go to workspaces
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,12,32.2,36.512499999999996,>>,I go to workspaces And then within workspaces we want to hit the little plus
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,13,36.512499999999996,36.8,>>,here
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,14,37.0,38.96,>>,and then you add a get workspace
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,15,39.75,45.87705882352941,>>,So within the Git workspace we want to add in the um the correct GitHub link
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,16,45.87705882352941,46.26,>>,here
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,17,46.43,51.633125,>>,which is gonna be this one here We have our Snowflake unstructured data day one
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,18,51.633125,51.98,>>,lab
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,19,52.59,57.87888888888889,>>,So we call this like before OK then for our our API integration we want to say
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,20,57.87888888888889,58.19,>>,data
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,21,58.19,59.67,>>,expert course git
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,22,60.27,65.46375,>>,Then for our credential secret we want to say course credentials git and then we
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,23,65.46375,65.81,>>,want
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,24,65.81,67.63,>>,to say data expert course token
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,25,68.53,70.37,>>,And then we just say create
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,26,71.97,74.45,>>,And that's it And now we have a repo
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,27,75.3,78.91411764705883,,And so this is pretty straightforward This is how you can get access to the code
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,28,78.91411764705883,79.14,,You
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,29,79.14,81.7275,,can actually get access to the code even if you don't have a GitHub That's
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,30,81.7275,81.9,,what's
+Q7,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,31,81.9,83.65,,pretty cool about this like if you
+Q8,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,625,1642.73,1646.7488235294118,,bankrupt bankrupting me Uh that would be uh that would be bad at least 6 pages
+Q8,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,626,1646.7488235294118,1647.0,,here
+Q8,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,627,1647.49,1648.15,,And um
+Q8,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,628,1648.94,1654.11,,Then what we have here is this response format is this is
+Q8,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,629,1655.37,1655.69,,This is
+Q8,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,630,1656.47,1662.164117647059,>>,how we can uh extract So we're just gonna look at 3 values here assets revenue
+Q8,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,631,1662.164117647059,1662.52,>>,and
+Q8,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,632,1662.52,1666.860625,>>,EPS diluted These are the 3 things that we're gonna be looking at and nothing
+Q8,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,633,1666.860625,1667.15,>>,else
+Q8,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,634,1667.27,1668.5,,So if we run this
+Q8,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,635,1671.9,1676.3426666666667,,Annual reports Oh I forgot to choose database my bad We gotta actually choose
+Q8,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,636,1676.3426666666667,1676.66,,database
+Q8,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,637,1676.66,1679.1,,here boot camp and then uh
+Q8,1,CONFIRMED,unstructureddatamodelingonsnowflakeday1lab-nov26,638,1680.51,1681.56,,Student ZW

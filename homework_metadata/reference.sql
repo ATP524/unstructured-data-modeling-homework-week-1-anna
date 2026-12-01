@@ -1,5 +1,6 @@
 -- Student inputs for program 908. Run in the Day 2 student schema.
--- Evidence intervals are provided separately for scoring.
+-- Students can submit without evidence intervals. Any interval-based scoring is done separately by the instructor.
+-- @runbook:begin A1.build role=BUILD cost=none writes=hw1_assigned_lessons,hw1_questions purpose=[A.1] Assigned lessons and questions (instructor reference.sql, unchanged)
 CREATE OR REPLACE VIEW hw1_assigned_lessons AS
 SELECT column1::NUMBER AS lesson_slot, TRIM(column2::VARCHAR) AS lesson_slug
 FROM VALUES
@@ -19,8 +20,10 @@ FROM VALUES
     ('Q7', 'How do I connect the Day 1 lab GitHub repository in Snowflake Workspaces?', TRUE),
     ('Q8', 'Which three financial metrics does the Day 1 lab extract first?', TRUE),
     ('U1', 'What is the parking policy at the DataExpert office?', FALSE);
+-- @runbook:end A1.build
 
 -- Both checks must return TRUE before using the assignment inputs.
+-- @runbook:begin A1.check role=CHECK expect=col:LESSON_INPUTS_READY=True,col:QUESTION_INPUTS_READY=True purpose=[A.1] Both readiness checks must return TRUE
 SELECT COUNT(*) = 2 AND COUNT(DISTINCT lesson_slug) = 2
        AND COALESCE(COUNT_IF(lesson_slug = '' OR STARTSWITH(lesson_slug, 'REPLACE_')), 0) = 0
        AS lesson_inputs_ready
@@ -31,3 +34,4 @@ SELECT COUNT(*) = 9 AND COUNT(DISTINCT question_id) = 9
        AND COALESCE(COUNT_IF(question_text = '' OR STARTSWITH(question_text, 'REPLACE_')), 0) = 0
        AS question_inputs_ready
 FROM hw1_questions;
+-- @runbook:end A1.check

@@ -1,0 +1,2 @@
+"FROZEN_AT","RUN_ID","RANKED_ROWS","RUN_LOG_ROWS","RANKED_MD5","RUN_LOG_MD5","NOTE"
+"2026-11-26 13:59:09.894000000 -08:00","8a3eacd62917","48","16","7a4d6c5581f3994c654d9efdf9b79154","595dc16afe489266f563816c6e88f592","first export: rankings frozen; 2026-11-26: header line lowercased to the README column names (data rows unchanged, rankings not rerun)"

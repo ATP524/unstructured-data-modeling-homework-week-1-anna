@@ -1,0 +1,14 @@
+question_id,method,kind,evidence
+Q1,CHARACTER,poorly placed jump,rank 2.0 unstructureddatamodelingonsnowflakeday1lecture-nov26:char:0010 jumps to 740.7s; interval 740.8-758.8s; error 0.1s (-0.1s vs the interval start); chunk 85.1s long
+Q1,CUE,poorly placed jump,rank 2.0 unstructureddatamodelingonsnowflakeday1lecture-nov26:cue:0018 jumps to 720.3s; interval 740.8-758.8s; error 20.5s (-20.5s vs the interval start); chunk 42.9s long
+Q2,CHARACTER,poorly placed jump,rank 1.0 unstructureddatamodelingonsnowflakeday1lecture-nov26:char:0007 jumps to 518.7s; interval 544.6-562.9s; error 25.9s (-25.9s vs the interval start); chunk 85.3s long
+Q2,CUE,poorly placed jump,rank 1.0 unstructureddatamodelingonsnowflakeday1lecture-nov26:cue:0013 jumps to 523.7s; interval 544.6-562.9s; error 20.9s (-20.9s vs the interval start); chunk 39.1s long
+Q3,CUE,poorly placed jump,rank 3.0 unstructureddatamodelingonsnowflakeday1lecture-nov26:cue:0042 jumps to 1681.7s; interval 1704.2-1738.4s; error 22.5s (-22.5s vs the interval start); chunk 44.2s long
+Q4,CHARACTER,poorly placed jump,rank 3.0 unstructureddatamodelingonsnowflakeday1lecture-nov26:char:0029 jumps to 2148.6s; interval 2187.6-2196.7s; error 39.0s (-39.0s vs the interval start); chunk 85.4s long
+Q5,CHARACTER,poorly placed jump,rank 1.0 unstructureddatamodelingonsnowflakeday1lecture-nov26:char:0014 jumps to 1036.2s; interval 1066.1-1126.0s; error 29.9s (-29.9s vs the interval start); chunk 85.4s long
+Q5,CUE,poorly placed jump,rank 1.0 unstructureddatamodelingonsnowflakeday1lecture-nov26:cue:0026 jumps to 1040.2s; interval 1066.1-1126.0s; error 25.9s (-25.9s vs the interval start); chunk 41.1s long
+Q6,CHARACTER,poorly placed jump,rank 2.0 unstructureddatamodelingonsnowflakeday1lecture-nov26:char:0019 jumps to 1406.6s; interval 1450.0-1474.7s; error 43.4s (-43.4s vs the interval start); chunk 85.4s long
+Q6,CUE,miss,no qualifying result in the top 3; rank 1 was unstructureddatamodelingonsnowflakeday1lecture-nov26:cue:0037
+Q7,CHARACTER,poorly placed jump,rank 1.0 unstructureddatamodelingonsnowflakeday1lab-nov26:char:0000 jumps to 0.0s; interval 27.0-74.5s; error 27.0s (-27.0s vs the interval start); chunk 96.1s long
+Q8,CHARACTER,miss,no qualifying result in the top 3; rank 1 was unstructureddatamodelingonsnowflakeday1lab-nov26:char:0005
+Q8,CUE,miss,no qualifying result in the top 3; rank 1 was unstructureddatamodelingonsnowflakeday1lab-nov26:cue:0010

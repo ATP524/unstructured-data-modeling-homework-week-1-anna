@@ -1,0 +1,17 @@
+question_id,method,run_id,ran_at,status,rows_returned,error,top_score,top_source_id,embedding_model,top_k,ranking_query_id
+Q1,CHARACTER,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.4952,unstructureddatamodelingonsnowflakeday1lecture-nov26:char:0012,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
+Q1,CUE,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.6335,unstructureddatamodelingonsnowflakeday1lecture-nov26:cue:0024,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
+Q2,CHARACTER,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.5147,unstructureddatamodelingonsnowflakeday1lecture-nov26:char:0007,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
+Q2,CUE,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.54,unstructureddatamodelingonsnowflakeday1lecture-nov26:cue:0013,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
+Q3,CHARACTER,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.634,unstructureddatamodelingonsnowflakeday1lecture-nov26:char:0023,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
+Q3,CUE,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.5338,unstructureddatamodelingonsnowflakeday1lecture-nov26:cue:0040,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
+Q4,CHARACTER,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.5946,unstructureddatamodelingonsnowflakeday1lecture-nov26:char:0023,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
+Q4,CUE,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.5228,unstructureddatamodelingonsnowflakeday1lecture-nov26:cue:0040,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
+Q5,CHARACTER,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.5934,unstructureddatamodelingonsnowflakeday1lecture-nov26:char:0014,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
+Q5,CUE,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.5503,unstructureddatamodelingonsnowflakeday1lecture-nov26:cue:0026,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
+Q6,CHARACTER,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.5921,unstructureddatamodelingonsnowflakeday1lecture-nov26:char:0020,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
+Q6,CUE,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.6214,unstructureddatamodelingonsnowflakeday1lecture-nov26:cue:0037,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
+Q7,CHARACTER,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.6639,unstructureddatamodelingonsnowflakeday1lab-nov26:char:0000,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
+Q7,CUE,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.647,unstructureddatamodelingonsnowflakeday1lab-nov26:cue:0001,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
+Q8,CHARACTER,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.4266,unstructureddatamodelingonsnowflakeday1lab-nov26:char:0005,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
+Q8,CUE,8a3eacd62917,2026-11-26 13:59:00.904000-08:00,OK,3,,0.4045,unstructureddatamodelingonsnowflakeday1lab-nov26:cue:0010,snowflake-arctic-embed-l-v2.0,3,01c8ad87-030d-9849-0000-33eb09a57df6
